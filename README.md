@@ -6,7 +6,7 @@ QIML represents a hybrid quantum–classical paradigm designed to model complex,
 
 ## 1. Project Vision and Next Steps
 
-The immediate and most critical extension of this work is to scale up the validated **QIML framework** from the current academic test cases to large-scale, real-world problems.  
+The immediate and most critical extension of this work is to scale up the validated **QIML framework** from the current cases to large-scale, real-world problems.  
 The next logical target domain is **weather and climate prediction**, where long-horizon stability and physical consistency remain open challenges.
 
 This direction is significant because it allows us to demonstrate the **practical value** of hybrid quantum–classical models on problems of immense scientific and economic importance.
