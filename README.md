@@ -16,7 +16,7 @@ This direction is significant because it allows us to demonstrate the **practica
 - **Language:** Python  
 - **Core Libraries:**  
   - Classical components: PyTorch (Koopman model, data handling, training loops)  
-  - Quantum components: Qiskit (quantum circuit design, simulation, and execution)  
+  - Quantum components: cuda-Q (quantum circuit design, simulation, and execution)  
 - **GPU Acceleration:**  
   Fully integrated through PyTorch’s CUDA back-end.  
   Classical–quantum coupling is achieved via a hybrid training loop where the GPU-based classical optimiser interacts directly with QPU-generated priors.
@@ -37,7 +37,7 @@ Refer to internal documentation or data-sharing instructions for the appropriate
 Ensure the dataset is placed in the expected path before training.
 
 ### 3. Train the Quantum Prior
-Run the quantum prior training script:
+Revise the quantum component into cuda-q and run the quantum prior training script:
 ```bash
 python script/Q-prior_tcf.py
 ```
