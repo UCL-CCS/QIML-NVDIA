@@ -3,7 +3,6 @@
 This repository hosts a streamlined version of the **Quantum-Informed Machine Learning (QIML)** framework, developed at **University College London (UCL) – Centre for Computational Science (CCS)**, for collaborative work with **NVIDIA**.  
 QIML represents a hybrid quantum–classical paradigm designed to model complex, chaotic dynamical systems with long-term stability beyond the reach of classical AI/ML approaches.
 
----
 
 ## 1. Project Vision and Next Steps
 
@@ -12,30 +11,7 @@ The next logical target domain is **weather and climate prediction**, where long
 
 This direction is significant because it allows us to demonstrate the **practical value** of hybrid quantum–classical models on problems of immense scientific and economic importance.
 
-### Planned Next Steps
-- **Data Integration and Scaling:**  
-  Adapt existing pipelines to handle large-scale meteorological and turbulence datasets.  
-  Classical components (Koopman models and training routines) will be scaled up for multi-GPU systems using PyTorch’s distributed acceleration tools.
-
-- **Quantum Prior Scaling:**  
-  Extend quantum generators to next-generation processors (>50 qubits) to learn and compress higher-order invariants of complex dynamical systems.
-
-- **Theoretical Development:**  
-  Formalise the scientific foundations explaining why the quantum-informed approach achieves superior long-term stability, particularly by linking quantum-like phenomena in chaotic dynamics to the effectiveness of QIML priors.
-
----
-
-## 2. State of the Art and Our Advantage
-
-The current state-of-the-art for learning partial differential equation (PDE) dynamics relies on classical operator-learning models such as **Fourier Neural Operators (FNOs)** and **Markov Neural Operators (MNOs)**.  
-While highly effective for short-term prediction, these models typically diverge into non-physical states in long-horizon rollouts of chaotic systems.
-
-Our QIML framework has already **surpassed these methods in long-term stability**, maintaining physically consistent predictions over extended time windows.  
-The next objective is to apply this stable hybrid paradigm to **three-dimensional turbulence and other industrially relevant systems**, establishing clear practical quantum advantage in scientific simulation.
-
----
-
-## 3. Technical Overview
+## 2. Technical Overview
 
 - **Language:** Python  
 - **Core Libraries:**  
@@ -45,31 +21,7 @@ The next objective is to apply this stable hybrid paradigm to **three-dimensiona
   Fully integrated through PyTorch’s CUDA back-end.  
   Classical–quantum coupling is achieved via a hybrid training loop where the GPU-based classical optimiser interacts directly with QPU-generated priors.
 
----
-
-## 4. Computational Resources
-
-The resource requirements are designed to remain practical for near-term implementation.
-
-| Resource Type | Current Scale | Next Target |
-|----------------|----------------|----------------|
-| **GPU** | Single NVIDIA A100 | Multi-GPU node for large-scale 3D systems |
-| **Qubit Count** | 10–15 qubits | >50 qubits, with emphasis on improved connectivity and gate fidelity |
-
-The primary scaling objective is not raw qubit count but **enhanced noise resilience and inter-qubit connectivity**, both critical for accurate learning of quantum priors.
-
----
-
-## 5. Deliverables and Dissemination
-
-- **Primary Deliverable (Completed):**  
-  A comprehensive scientific paper, publicly available as a preprint:  
-  [arXiv:2507.19861](https://arxiv.org/abs/2507.19861)
-
-
----
-
-## 6. Setup and Run
+## 3. Setup and Run
 
 Follow the steps below to reproduce and extend the QIML workflow.
 
@@ -105,17 +57,13 @@ Use the visualisation tools to test, inspect and analyse the outcomes:
 python visualise/visualization_TCF.ipynb
 ```
 
----
-
-## 7. Citation
+## 4. Citation
 
 If you use or build upon this work, please cite the QIML paper:
 
 > Wang, M., Xue, X., Coveney, P., et al.  
 > *Quantum-Informed Machine Learning for Predicting Spatiotemporal Chaos with Practical Quantum Advantage* (2025).  
 > arXiv:2507.19861.
-
----
 
 © 2025 UCL Centre for Computational Science (CCS).  
 Developed in collaboration with NVIDIA.
