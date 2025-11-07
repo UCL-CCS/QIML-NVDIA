@@ -1,6 +1,6 @@
 # Quantum-Informed Machine Learning (QIML) — NVIDIA Collaboration Edition
 
-This repository hosts a streamlined version of the **Quantum-Informed Machine Learning (QIML)** framework, developed at **University College London (UCL) – Centre for Computational Science (CCS)**, for collaborative work with **NVIDIA**.  QIML represents a hybrid quantum–classical paradigm designed to model complex, chaotic dynamical systems with long-term stability beyond the reach of classical AI/ML approaches.
+This repository hosts a streamlined version of the **Quantum-Informed Machine Learning (QIML)** framework, developed at **University College London (UCL) – Centre for Computational Science (CCS)**, for collaborative work with **NVIDIA** and **LRZ**.  QIML represents a hybrid quantum–classical paradigm designed to model complex, chaotic dynamical systems with long-term stability beyond the reach of classical AI/ML approaches.
 
 
 ## 1. Project Vision and Next Steps
@@ -64,6 +64,6 @@ If you use or build upon this work, please cite the QIML paper:
 > arXiv:2507.19861.
 
 © 2025 UCL Centre for Computational Science (CCS).  
-Developed in collaboration with NVIDIA.
+Developed in collaboration with NVIDIA and LRZ.
 
 
