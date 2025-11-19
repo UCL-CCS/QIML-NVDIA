@@ -160,7 +160,7 @@ global_pdf = global_pdf_accum / num_images
 
 # -------------------------------
 plt.figure(figsize=(10, 5))
-plt.plot(bin_centers, global_pdf, label="Learned Global Speed PDF")
+plt.plot(bin_centers, global_pdf, label="Learned Q-prior")
 plt.xlabel("Speed (v)")
 plt.ylabel("Probability Density")
 plt.title(f"Q-prior Learned by QG with ({n_qubits} qubits)")
